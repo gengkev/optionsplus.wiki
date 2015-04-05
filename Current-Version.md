@@ -2,6 +2,8 @@ Current version of OptionsPlus
 
 Copied manually from [CurrentVersion](https://code.google.com/p/optionsplus/wiki/CurrentVersion).
 
+***
+
 Download
 ========
 
